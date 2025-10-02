@@ -101,5 +101,5 @@ Mục tiêu của việc nghiên cứu thị trường là tìm hiểu cách th�
 <h3>Bảng tổng hợp & so sánh giải pháp</h3>
 <img width="767" height="443" alt="image" src="https://github.com/user-attachments/assets/f8c877cd-0db4-41d0-9d75-f20969a9cd09" />
 
-<h3>Business Canvas</h3>
+<h2>Business Canvas</h2>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2c2947f3-e766-44d9-807d-46ca3ce3fddf" />
