@@ -1,5 +1,3 @@
-<h1>EcoTrade</h1>
-
 <h2>PHẦN 1: GIỚI THIỆU CHUNG</h2>
 <h3>Mục tiêu khảo sát và nghiên cứu</h3>
 Trong những năm gần đây, xu hướng tiêu dùng bền vững và kinh tế tuần hoàn ngày càng được chú trọng. Người tiêu dùng, đặc biệt là giới trẻ, không chỉ quan tâm đến giá cả mà còn quan tâm đến tác động môi trường từ thói quen mua sắm. Việc tận dụng và tái sử dụng đồ cũ không chỉ giúp tiết kiệm chi phí mà còn góp phần giảm thiểu rác thải, hạn chế việc sản xuất mới gây ô nhiễm.
