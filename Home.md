@@ -88,9 +88,6 @@ Kết quả khảo sát thực tế:
 
 → Các tính năng “đánh dấu đã trao”, “bản đồ”, “báo cáo vi phạm” ít phiếu hơn.
 
-<h3>Tự đánh giá quá trình khảo sát</h3>
-Quá trình khảo sát người dùng cho dự án EcoTrade được triển khai qua Google Forms với hơn 50 phản hồi hợp lệ, chủ yếu đến từ sinh viên và một phần nhân viên văn phòng. Việc triển khai tương đối thuận lợi nhờ phát tán link khảo sát trong các nhóm lớp, nhóm bạn bè và mạng xã hội.
-
 <h2>PHẦN 3: NGHIÊN CỨU THỊ TRƯỜNG</h2>
 <h3>Mục tiêu nghiên cứu các giải pháp đang có ở thị trường</h3>
 
