@@ -31,9 +31,7 @@ Ma trận dưới đây được sử dụng để xác định **mức độ ư
 | **Impact cao** | 🟩 Đăng bài cho đồ <br> 🟩 Tìm kiếm & lọc đồ <br> 🟩 Chat trực tiếp | 🟦 Báo cáo vi phạm & đánh giá uy tín |
 | **Impact thấp** | 🟨 Đánh dấu “Đã trao” | 🟥 Các tính năng mở rộng khác (bản đồ, điểm thưởng, v.v.) |
 
-📌 **=>** Giai đoạn MVP sẽ ưu tiên các tính năng nằm trong nhóm **High Impact – Low Effort** (ô màu xanh lá).
-
-*(Bạn có thể chèn hình ma trận minh họa nếu có, ví dụ: `impact-effort-ecotrade.png`)*
+ **=>** Giai đoạn MVP sẽ ưu tiên các tính năng nằm trong nhóm **High Impact – Low Effort** (ô màu xanh lá).
 
 ---
 
