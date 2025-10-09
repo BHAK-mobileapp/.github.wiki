@@ -1,4 +1,4 @@
-## 🎯 Mục tiêu
+## 1. Mục tiêu
 Phần này trình bày các **tính năng cốt lõi (Minimum Viable Product - MVP)** của ứng dụng EcoTrade.  
 Mục tiêu của phiên bản MVP là xây dựng **một sản phẩm có thể sử dụng được ngay**, thể hiện rõ giá trị cốt lõi:  
 > "Giúp người dùng mua bán và trao đổi đồ cũ một cách nhanh chóng, an toàn và minh bạch."
@@ -10,7 +10,7 @@ Các tính năng dưới đây được lựa chọn dựa trên:
 
 ---
 
-## 🚀 Danh sách tính năng MVP
+## 2. Danh sách tính năng MVP
 
 | **Tính năng** | **Mô tả** | **Lý do chọn / Mục tiêu** |
 |----------------|------------|----------------------------|
@@ -22,7 +22,7 @@ Các tính năng dưới đây được lựa chọn dựa trên:
 
 ---
 
-## 🧭 Impact–Effort Matrix
+## 3. Impact–Effort Matrix
 
 Ma trận dưới đây được sử dụng để xác định **mức độ ưu tiên triển khai** của các tính năng dựa trên tác động (impact) và độ phức tạp (effort).
 
@@ -30,7 +30,7 @@ Ma trận dưới đây được sử dụng để xác định **mức độ ư
 
 ---
 
-## 🧩 Lộ trình triển khai MVP (Dự kiến)
+## 4. Lộ trình triển khai MVP (Dự kiến)
 
 | **Giai đoạn** | **Thời gian (dự kiến)** | **Công việc chính** |
 |----------------|--------------------------|----------------------|
