@@ -10,7 +10,7 @@ Tại Việt Nam, các hoạt động mua bán đồ cũ vốn phổ biến thô
 
 ---
 
-### Mục tiêu dự án
+### 1. Mục tiêu dự án
 Từ những thực tế đó, nhóm quyết định phát triển ý tưởng **“EcoTrade”** – một nền tảng **chuyên biệt cho việc mua bán và trao đổi đồ cũ**.  
 Dự án hướng đến mục tiêu:
 
@@ -20,7 +20,7 @@ Dự án hướng đến mục tiêu:
 
 ---
 
-###  Giá trị cốt lõi
+###  2. Giá trị cốt lõi
 EcoTrade không chỉ là một ứng dụng mua bán thông thường, mà là **một nền tảng kết nối dựa trên niềm tin và tác động xã hội tích cực**, với các giá trị:
 
 - **“Green” – Bền vững:** Khuyến khích sử dụng lại, giảm rác thải tiêu dùng.  
@@ -29,14 +29,14 @@ EcoTrade không chỉ là một ứng dụng mua bán thông thường, mà là 
 
 ---
 
-###  Đối tượng người dùng
+###  3. Đối tượng người dùng
 - Sinh viên và người trẻ có nhu cầu trao đổi đồ cũ giá rẻ.  
 - Người thuê trọ, hộ gia đình nhỏ muốn thanh lý đồ không dùng đến.  
 - Nhóm thiện nguyện, cộng đồng thu gom đồ cũ để hỗ trợ người khác.  
 
 ---
 
-### Định hướng phát triển
+### 4. Định hướng phát triển
 Giai đoạn đầu, EcoTrade tập trung phát triển phiên bản **MVP (Minimum Viable Product)** với các tính năng cốt lõi:
 - Đăng bài cho đồ cũ (ảnh, mô tả, vị trí, tình trạng).  
 - Tìm kiếm & lọc theo danh mục và khoảng cách.  
