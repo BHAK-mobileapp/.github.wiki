@@ -1,3 +1,5 @@
+🔗 [Quay lại trang Home](Home)
+
 Phần này mô tả cách người dùng tương tác với **hai tính năng cốt lõi của EcoTrade** – đăng bài cho đồ cũ và tìm kiếm, liên hệ người cho.  
 ---
 
