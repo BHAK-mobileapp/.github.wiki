@@ -1,3 +1,5 @@
+🔗 [Quay lại trang Home](Home)
+
 ## 1. Mục tiêu nghiên cứu các giải pháp đang có trên thị trường
 
 Trong bối cảnh xu hướng tiêu dùng xanh ngày càng được quan tâm, nhu cầu **mua bán và trao đổi đồ cũ** đã trở thành một phân khúc tiềm năng. Nhiều ứng dụng và nền tảng đã ra đời nhằm kết nối người bán và người mua, điển hình như **Chợ Tốt**, **Facebook Marketplace**, **Shopee (mục hàng cũ)**, **Carousell**, và **Oreka**. Tuy nhiên, thị trường này vẫn còn tồn tại nhiều **khoảng trống về độ tin cậy, an toàn giao dịch và mô hình kinh doanh bền vững**.
