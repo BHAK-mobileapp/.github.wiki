@@ -26,7 +26,7 @@ Các tính năng dưới đây được lựa chọn dựa trên:
 
 Ma trận dưới đây được sử dụng để xác định **mức độ ưu tiên triển khai** của các tính năng dựa trên tác động (impact) và độ phức tạp (effort).
 
-<img width="80%" alt="Đánh dấu “Đã giao”" src="https://github.com/user-attachments/assets/bd1d442d-7a8c-4ecb-ab38-dfaf581aecf2" />
+<img width="100%" alt="Đánh dấu “Đã giao”" src="https://github.com/user-attachments/assets/bd1d442d-7a8c-4ecb-ab38-dfaf581aecf2" />
 
 ---
 
