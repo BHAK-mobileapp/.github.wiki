@@ -1,11 +1,11 @@
 <h2>PHẦN 1: GIỚI THIỆU CHUNG</h2>
-<h3>Đối tượng khảo sát và phạm vi thực hiện</h3>
+<h3>1. Đối tượng khảo sát và phạm vi thực hiện</h3>
 
 * Đối tượng khảo sát: Học sinh, sinh viên, nhân viên văn phòng, v.v, các cá nhân có nhu cầu mua sắm tiết kiệm, hoặc quan tâm đến việc thu gom tái sử dụng đồ cũ với mục tiêu bảo vệ môi trường.
 * Phạm vi khảo sát: Tập trung vào người dùng tại các thành phố lớn (TP.HCM, Vũng Tàu…), nơi nhu cầu trao đổi đồ cũ cao và sự đa dạng về sản phẩm lớn.
 * Sản phẩm khảo sát: Các loại sản phẩm có nhu cầu trao đổi, mua bán lớn và thường xuyên như sách vở, thiết bị điện tử, đồ gia dụng,...
 
-<h3>Phương pháp khảo sát và thu thập dữ liệu</h3>
+<h3>2. Phương pháp khảo sát và thu thập dữ liệu</h3>
 
 * Để thu thập được thông tin người dùng về nhu cầu trao đổi và mua bán đồ dùng cũ, nhóm lựa chọn phương pháp khảo sát trực tuyến bằng Google Form. Đây là cách tiếp cận phù hợp, dễ dàng tới các tập đối tượng khách hàng mục tiêu (học sinh, sinh viên, nhân viên văn phòng,...) mà nhóm đang hướng tới.
 * Hình thức khảo sát: Bảng hỏi trực tuyến (Google Form) bao gồm các câu hỏi trắc nghiệm (chọn 1 đáp án duy nhất, chọn nhiều đáp án) , và câu hỏi mở để cho phép người dùng nêu ý kiến tự do.
@@ -22,7 +22,7 @@
   * Kết quả sau đó sẽ được tổng hợp lại thành bảng biểu và so sánh với giả định ban đầu mà nhóm đặt ra để rút ra một số thông tin cần thiết cho việc phát triển ứng dụng sau đó.
 
 <h2>PHẦN 2: TỔNG HỢP KẾT QUẢ KHẢO SÁT</h2>
-<h3>Thời điểm kết thúc khảo sát và số lượng phản hồi</h3>
+<h3>1. Thời điểm kết thúc khảo sát và số lượng phản hồi</h3>
 Cuộc khảo sát này đã kết thúc vào tháng 9 vừa qua, với tổng cộng 51 phản hồi được thu thập. Đây là một con số quan trọng, cung cấp cái nhìn ban đầu về mức độ quan tâm hoặc tham gia của người dùng. Với 51 phản hồi, chúng ta có một tập dữ liệu nhỏ nhưng đủ để bắt đầu phân tích sơ bộ về các xu hướng hoặc ý kiến được thể hiện. Để có cái nhìn sâu sắc hơn, cần phải xem xét nội dung chi tiết của các phản hồi này và so sánh với mục tiêu ban đầu của cuộc khảo sát.
 <h3>Trình bày dữ liệu bằng bảng biểu & biểu đồ và phân tích insight</h3>
 <img width="724" height="303" alt="image" src="https://github.com/user-attachments/assets/582af4ba-bc55-4256-aac6-007c9bf47102" />
@@ -53,7 +53,7 @@ Top 3 tính năng ưu tiên là:
 * Tính năng cốt lõi: Đăng bài dễ dàng (ảnh + mô tả), tìm kiếm lọc theo nhu cầu, chat trực tiếp → nên được ưu tiên phát triển trong MVP.
 * Tiềm năng phát triển: Người dùng mong muốn tính năng bản đồ, báo cáo vi phạm, đánh dấu “đã trao” → có thể triển khai ở giai đoạn sau để tăng độ tin cậy và minh bạch.
 
-<h3>Đối chiếu với giả định ban đầu và điều chỉnh</h3>
+<h3>2. Đối chiếu với giả định ban đầu và điều chỉnh</h3>
 
 Giả định ban đầu của EcoTrade:
 * Người dùng chính: sinh viên, hộ gia đình, người có thu nhập thấp.
