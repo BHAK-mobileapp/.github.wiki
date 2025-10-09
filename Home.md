@@ -40,12 +40,6 @@ Wiki này được chia thành các phần sau:
 | [**Project Plan**](Project-Plan) | Kế hoạch phát triển, phân công nhiệm vụ và mốc tiến độ. |
 
 ---
-
-## 🚀 Trạng thái hiện tại
-✅ Đã hoàn thành các bước khởi tạo dự án trên GitHub Organization.  
-✅ Đã thiết lập Wiki, Project Board và Business Canvas.  
-🔜 Đang hoàn thiện phần MVP và User Flow cho bản trình bày tiếp theo.  
-
 ---
 
 > 📅 *Dự án được thực hiện trong khuôn khổ học phần “Phát triển Ứng dụng Trên Thiết Bị Di Động” – Trường Đại học Bách Khoa TP.HCM (2025).*
