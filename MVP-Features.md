@@ -26,12 +26,7 @@ Các tính năng dưới đây được lựa chọn dựa trên:
 
 Ma trận dưới đây được sử dụng để xác định **mức độ ưu tiên triển khai** của các tính năng dựa trên tác động (impact) và độ phức tạp (effort).
 
-| | **Effort thấp (Dễ làm)** | **Effort cao (Phức tạp hơn)** |
-|----------------|-------------------------------|-------------------------------|
-| **Impact cao** | 🟩 Đăng bài cho đồ <br> 🟩 Tìm kiếm & lọc đồ <br> 🟩 Chat trực tiếp | 🟦 Báo cáo vi phạm & đánh giá uy tín |
-| **Impact thấp** | 🟨 Đánh dấu “Đã trao” | 🟥 Các tính năng mở rộng khác (bản đồ, điểm thưởng, v.v.) |
-
- **=>** Giai đoạn MVP sẽ ưu tiên các tính năng nằm trong nhóm **High Impact – Low Effort** (ô màu xanh lá).
+<img width="80%" alt="Đánh dấu “Đã giao”" src="https://github.com/user-attachments/assets/bd1d442d-7a8c-4ecb-ab38-dfaf581aecf2" />
 
 ---
 
