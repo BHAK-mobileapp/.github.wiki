@@ -1,8 +1,6 @@
 # 🧭 User Flows
 
 Phần này mô tả cách người dùng tương tác với **hai tính năng cốt lõi của EcoTrade** – đăng bài cho đồ cũ và tìm kiếm, liên hệ người cho.  
-Các luồng thao tác được thiết kế hướng đến sự **đơn giản, trực quan và thân thiện** trên nền tảng di động.
-
 ---
 
 ## 📦 Đăng bài cho đồ cũ
