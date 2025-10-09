@@ -1,3 +1,5 @@
+🔗 [Quay lại trang Home](Home)
+
 ## 1. Mục tiêu
 Phần này trình bày các **tính năng cốt lõi (Minimum Viable Product - MVP)** của ứng dụng EcoTrade.  
 Mục tiêu của phiên bản MVP là xây dựng **một sản phẩm có thể sử dụng được ngay**, thể hiện rõ giá trị cốt lõi:  
