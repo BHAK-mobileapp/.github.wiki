@@ -1,3 +1,4 @@
+🔗 [Quay lại trang Home](Home)
 
 Trong những năm gần đây, xu hướng **tiêu dùng bền vững** và **kinh tế tuần hoàn** ngày càng được chú trọng. Người tiêu dùng, đặc biệt là **giới trẻ**, không chỉ quan tâm đến giá cả mà còn chú ý đến tác động môi trường trong thói quen mua sắm.  
 Việc **tận dụng và tái sử dụng đồ cũ** không chỉ giúp tiết kiệm chi phí mà còn góp phần **giảm thiểu rác thải, hạn chế sản xuất mới gây ô nhiễm**.  
