@@ -1,4 +1,4 @@
-# 🗂️ Project Plan – EcoTrade
+🔗 [Quay lại trang Home](Home)
 
 ## 🎯 Mục tiêu quản lý dự án
 Phần **Project Plan** được xây dựng nhằm đảm bảo nhóm BHAK quản lý tiến độ và nhiệm vụ một cách khoa học, minh bạch và bám sát mô hình phát triển **Agile – Scrum**.  
