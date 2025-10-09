@@ -47,10 +47,14 @@ Nhóm đã trực tiếp **trải nghiệm và phân tích một số nền tả
 
 ## 🔍 Kết luận
 
-Qua quá trình nghiên cứu và trải nghiệm thực tế, nhóm nhận thấy rằng **các nền tảng hiện có vẫn chưa đáp ứng đầy đủ nhu cầu của người dùng Việt Nam**, đặc biệt ở các khía cạnh:
-- **Tính minh bạch và tin cậy** trong giao dịch còn yếu.  
-- **Chưa có ứng dụng nào chuyên biệt** cho việc trao đổi đồ cũ mang định hướng “xanh” và cộng đồng.  
-- **Thiếu cơ chế xác thực và đánh giá người dùng rõ ràng**.
+Qua quá trình nghiên cứu và trải nghiệm thực tế, nhóm nhận thấy rằng **các nền tảng hiện có vẫn chưa thực sự đáp ứng đầy đủ nhu cầu của người dùng Việt Nam** trong việc mua bán và trao đổi đồ cũ.  
+Một số hạn chế nổi bật có thể kể đến như:
 
-=> Đây chính là **khoảng trống thị trường** mà **EcoTrade** có thể tận dụng để phát triển thành **nền tảng chuyên biệt, an toàn, minh bạch và thân thiện với môi trường**, góp phần thúc đẩy thói quen tiêu dùng bền vững tại Việt Nam.
+- **Tính minh bạch và độ tin cậy** trong giao dịch còn thấp.  
+- **Thiếu các nền tảng chuyên biệt** tập trung vào định hướng “xanh” và cộng đồng chia sẻ.  
+- **Cơ chế xác thực và đánh giá người dùng** chưa được chú trọng, dễ dẫn đến rủi ro trong mua bán.
+
+Từ đó, nhóm nhận thấy **một khoảng trống rõ ràng trên thị trường**, nơi mà **EcoTrade** có thể phát huy thế mạnh của mình:  
+trở thành một **ứng dụng chuyên biệt, an toàn và thân thiện với môi trường**, góp phần **thúc đẩy lối sống bền vững và tiêu dùng có trách nhiệm** trong cộng đồng người Việt.
+
 
