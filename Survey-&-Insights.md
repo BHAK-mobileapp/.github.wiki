@@ -1,3 +1,4 @@
+<h2>PHẦN 1: GIỚI THIỆU CHUNG</h2>
 <h3>Đối tượng khảo sát và phạm vi thực hiện</h3>
 
 * Đối tượng khảo sát: Học sinh, sinh viên, nhân viên văn phòng, v.v, các cá nhân có nhu cầu mua sắm tiết kiệm, hoặc quan tâm đến việc thu gom tái sử dụng đồ cũ với mục tiêu bảo vệ môi trường.
