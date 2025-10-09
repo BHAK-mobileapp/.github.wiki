@@ -1,4 +1,4 @@
-## 3.1 Mục tiêu nghiên cứu các giải pháp đang có trên thị trường
+## 1. Mục tiêu nghiên cứu các giải pháp đang có trên thị trường
 
 Trong bối cảnh xu hướng tiêu dùng xanh ngày càng được quan tâm, nhu cầu **mua bán và trao đổi đồ cũ** đã trở thành một phân khúc tiềm năng. Nhiều ứng dụng và nền tảng đã ra đời nhằm kết nối người bán và người mua, điển hình như **Chợ Tốt**, **Facebook Marketplace**, **Shopee (mục hàng cũ)**, **Carousell**, và **Oreka**. Tuy nhiên, thị trường này vẫn còn tồn tại nhiều **khoảng trống về độ tin cậy, an toàn giao dịch và mô hình kinh doanh bền vững**.
 
@@ -7,7 +7,7 @@ Nhóm tập trung đánh giá theo các khía cạnh chính: **trải nghiệm n
 
 ---
 
-## 3.2 Bộ tiêu chí đánh giá giải pháp
+## 2. Bộ tiêu chí đánh giá giải pháp
 
 Để đảm bảo việc phân tích được khách quan, nhóm đã xây dựng **bộ tiêu chí đánh giá** gồm các yếu tố sau:
 
@@ -20,7 +20,7 @@ Nhóm tập trung đánh giá theo các khía cạnh chính: **trải nghiệm n
 
 ---
 
-## 3.3 Trải nghiệm thực tế và ghi nhận ý kiến
+## 3. Trải nghiệm thực tế và ghi nhận ý kiến
 
 Nhóm đã trực tiếp **trải nghiệm và phân tích một số nền tảng phổ biến hiện nay** để có cái nhìn thực tế hơn:
 
@@ -32,15 +32,16 @@ Nhóm đã trực tiếp **trải nghiệm và phân tích một số nền tả
 
 ---
 
-## 3.4 Bảng tổng hợp so sánh các nền tảng
+## 4. Bảng tổng hợp so sánh các nền tảng
 
 | **Ứng dụng** | **Ưu điểm / Điểm nổi bật** | **Hạn chế / Thách thức** | **Cơ hội cho EcoTrade** |
 |---------------|-----------------------------|---------------------------|--------------------------|
-| **Chợ Tốt** | Nền tảng lớn, nhiều người dùng, thao tác nhanh, dễ đăng tin. | Nhiều tin rác, chất lượng sản phẩm khó kiểm soát, công cụ lọc chưa hiệu quả. | Tập trung vào phân khúc “chất lượng – an toàn” thay vì số lượng. |
-| **Facebook Marketplace** | Phổ biến, dễ tiếp cận, lượng người dùng rất lớn. | Bị pha tạp quảng cáo, thiếu tính chuyên biệt, thiếu cơ chế xác minh. | Tạo không gian chuyên biệt và đáng tin cậy hơn cho đồ cũ. |
-| **Shopee (hàng cũ)** | Có hệ thống thanh toán, vận chuyển an toàn, tiện lợi. | Sản phẩm đồ cũ ít, danh mục chưa được chú trọng. | Khai thác thị trường “đồ cũ giá rẻ” độc lập, không lẫn với thương mại điện tử thông thường. |
-| **Carousell** | Giao diện đẹp, có tính năng trao đổi hàng hóa (swap). | Ít phổ biến tại Việt Nam, cộng đồng nhỏ. | Tận dụng ý tưởng trao đổi (swap) nhưng phát triển bản nội địa phù hợp hơn. |
-| **Oreka** | Ứng dụng Việt Nam, thân thiện, có hướng phát triển riêng cho đồ cũ. | Lượng người dùng còn ít, phạm vi hoạt động hẹp. | Học hỏi mô hình nội địa, mở rộng theo hướng cộng đồng và môi trường. |
+| **Chợ Tốt** | Phổ biến, lượng người dùng lớn, thao tác đăng tin nhanh. | Nhiều tin rác, khó kiểm soát chất lượng, thiếu cơ chế đánh giá rõ ràng. | Tập trung vào **kiểm duyệt nội dung** và **an toàn giao dịch** để tạo niềm tin cho người dùng. |
+| **Shopee cũ** | Nền tảng lớn, có hệ thống thanh toán và vận chuyển đồng bộ. | Chưa thực sự tập trung vào đồ cũ, ít người dùng trong phân khúc này. | Phát triển ứng dụng **chuyên sâu hơn về mảng second-hand**, tối ưu trải nghiệm đăng bán. |
+| **Facebook Marketplace** | Tiện lợi, dễ tiếp cận, cộng đồng người dùng đông đảo. | Dễ gặp tin giả, sản phẩm pha tạp, thiếu cơ chế kiểm chứng. | Xây dựng **hệ thống xác thực người dùng** và **phân loại sản phẩm rõ ràng**. |
+| **Carousell** | Giao diện đẹp, tính năng trao đổi (swap) độc đáo. | Chưa phổ biến tại Việt Nam, số lượng người dùng hạn chế. | Khai thác **lợi thế bản địa hóa** và **kết nối cộng đồng người Việt**. |
+| **Oreka** | Ứng dụng Việt Nam chuyên biệt cho mua bán đồ cũ, giao diện thân thiện. | Số lượng người dùng còn ít, phạm vi hoạt động chủ yếu ở các thành phố lớn. | **Học hỏi mô hình nội địa hóa** và **chiến lược truyền thông “xanh”**, mở rộng phạm vi toàn quốc. |
+
 
 ---
 
