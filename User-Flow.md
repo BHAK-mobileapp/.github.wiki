@@ -14,7 +14,10 @@ Giúp người dùng nhanh chóng đăng tải món đồ cũ họ muốn cho đ
 ### 1.3 Ghi chú
 - Các trường thông tin bắt buộc: **Tên sản phẩm**, **Hình ảnh**, **Danh mục**.  
 - Hệ thống có thể gợi ý vị trí tự động qua **Google Maps API**.  
-- Bài đăng sẽ được **kiểm duyệt sơ bộ** trước khi hiển thị công khai (giai đoạn sau).  
+- Bài đăng sẽ được **kiểm duyệt sơ bộ** trước khi hiển thị công khai (giai đoạn sau).
+
+<img width="1128" height="380" alt="image" src="https://github.com/user-attachments/assets/efb60766-fa79-4025-9f3d-d1dac4a824db" />
+  
 
 ---
 
@@ -26,10 +29,12 @@ Giúp người dùng dễ dàng tìm kiếm đồ họ cần và kết nối tr�
 ### 2.2 Quy trình thao tác
 Mở ứng dụng EcoTrade -> Chọn tab "Tìm kiếm" -> Nhập từ khóa hoặc chọn danh mục -> (Lọc kết quả theo khoảng cách hoặc khu vực) -> Xem danh sách sản phẩm phù hợp -> Nhấn vào sản phẩm để xem chi tiết -> Nhấn "Chat ngay" để liên hệ người cho -> Trao đổi và hẹn giao đồ -> Sau khi hoàn tất: Người đăng đánh dấu "Đã trao", và người nhận có thể đánh giá độ uy tín.
 
-## 💡 Ghi chú
+## 2.3 Ghi chú
 - Hệ thống **ưu tiên hiển thị sản phẩm gần vị trí người dùng**.  
 - Cơ chế **“Đánh dấu đã trao”** giúp tăng tính minh bạch và tránh trùng lặp.  
 - Tích hợp chat nội bộ qua **Firebase Realtime Database / Firestore Chat**.  
+
+<img width="1212" height="655" alt="image" src="https://github.com/user-attachments/assets/d23f18a7-330a-4c31-aff0-c0586f8d2253" />
 
 ---
 
