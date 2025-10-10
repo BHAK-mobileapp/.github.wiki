@@ -16,11 +16,11 @@ Các tính năng dưới đây được lựa chọn dựa trên:
 
 | **Tính năng** | **Mô tả** | **Lý do chọn / Mục tiêu** |
 |----------------|------------|----------------------------|
-| 🛒 **Đăng bài cho đồ** | Người dùng có thể đăng bài kèm ảnh, mô tả, vị trí và tình trạng đồ dùng. | Là bước khởi đầu của mọi hoạt động trao đổi. Được 100% người khảo sát đánh giá là cần thiết. |
-| 🔍 **Tìm kiếm & Lọc đồ** | Cho phép tìm kiếm theo danh mục, khoảng cách, tình trạng, hoặc từ khóa. | Giúp người dùng tiết kiệm thời gian tìm đồ phù hợp, giải quyết vấn đề “khó kết nối / khó tìm” trong khảo sát. |
-| 💬 **Chat trực tiếp giữa người cho và người nhận** | Tích hợp nhắn tin nội bộ trong ứng dụng. | Tăng tính kết nối, minh bạch và giảm rủi ro lừa đảo khi giao dịch. |
-| ✅ **Đánh dấu “Đã trao”** | Sau khi tặng đồ, người cho có thể đánh dấu để ẩn bài. | Tránh tin trùng, giúp giữ thông tin minh bạch và chính xác hơn. |
-| ⚠️ **Báo cáo vi phạm & Hệ thống đánh giá uy tín** | Người dùng có thể báo cáo bài vi phạm và đánh giá người dùng khác. | Tăng tính an toàn, xây dựng niềm tin trong cộng đồng EcoTrade. |
+|  **Đăng bài cho đồ** | Người dùng có thể đăng bài kèm ảnh, mô tả, vị trí và tình trạng đồ dùng. | Là bước khởi đầu của mọi hoạt động trao đổi. Được 100% người khảo sát đánh giá là cần thiết. |
+|  **Tìm kiếm & Lọc đồ** | Cho phép tìm kiếm theo danh mục, khoảng cách, tình trạng, hoặc từ khóa. | Giúp người dùng tiết kiệm thời gian tìm đồ phù hợp, giải quyết vấn đề “khó kết nối / khó tìm” trong khảo sát. |
+|  **Chat trực tiếp giữa người cho và người nhận** | Tích hợp nhắn tin nội bộ trong ứng dụng. | Tăng tính kết nối, minh bạch và giảm rủi ro lừa đảo khi giao dịch. |
+|  **Đánh dấu “Đã trao”** | Sau khi tặng đồ, người cho có thể đánh dấu để ẩn bài. | Tránh tin trùng, giúp giữ thông tin minh bạch và chính xác hơn. |
+|  **Báo cáo vi phạm & Hệ thống đánh giá uy tín** | Người dùng có thể báo cáo bài vi phạm và đánh giá người dùng khác. | Tăng tính an toàn, xây dựng niềm tin trong cộng đồng EcoTrade. |
 
 ---
 
@@ -43,7 +43,7 @@ Ma trận dưới đây được sử dụng để xác định **mức độ ư
 
 ---
 
-## ✅ Tổng kết
+##  Tổng kết
 Phiên bản **MVP của EcoTrade** sẽ tập trung vào **5 tính năng chính**:
 
 1. Đăng bài cho đồ  
