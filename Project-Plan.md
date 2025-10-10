@@ -1,12 +1,12 @@
 🔗 [Quay lại trang Home](Home)
 
-## 🎯 Mục tiêu quản lý dự án
+## 1. Mục tiêu quản lý dự án
 Phần **Project Plan** được xây dựng nhằm đảm bảo nhóm BHAK quản lý tiến độ và nhiệm vụ một cách khoa học, minh bạch và bám sát mô hình phát triển **Agile – Scrum**.  
 Tất cả các công việc được chia nhỏ thành **Task**, gán cho từng thành viên cụ thể, và theo dõi tiến độ qua **GitHub Project Board**.
 
 ---
 
-## ⚙️ Cấu trúc quản lý công việc (Workflow)
+## 2. Cấu trúc quản lý công việc (Workflow)
 
 Nhóm sử dụng **Scrum Board** trên GitHub Project với 5 cột chính:
 
@@ -20,7 +20,7 @@ Nhóm sử dụng **Scrum Board** trên GitHub Project với 5 cột chính:
 
 ---
 
-## 🧩 Sprint & Milestones
+## 3. Sprint & Milestones
 
 Nhóm chia kế hoạch thành **3 giai đoạn chính**, tương ứng với tiến trình học phần:
 
@@ -32,15 +32,15 @@ Nhóm chia kế hoạch thành **3 giai đoạn chính**, tương ứng với ti
 
 ---
 
-## 📅 Cập nhật tiến độ
+## 4. Cập nhật tiến độ
 
 | Hạng mục | Trạng thái | Ghi chú |
 |-----------|-------------|---------|
-| **Khảo sát người dùng** | ✅ Hoàn thành | Đã thu thập 51 phản hồi và phân tích insight. |
-| **Business Canvas** | ✅ Hoàn thành | Đã hoàn thiện mô hình kinh doanh và giá trị cốt lõi. |
-| **Market Research** | ✅ Hoàn thành | Đã nghiên cứu 5 ứng dụng tương tự và xác định khoảng trống thị trường. |
-| **MVP Features** | 🔄 Đang triển khai | Dự kiến hoàn thiện trong giai đoạn tiếp theo. |
+| **Khảo sát người dùng** |  Hoàn thành | Đã thu thập 51 phản hồi và phân tích insight. |
+| **Business Canvas** |  Hoàn thành | Đã hoàn thiện mô hình kinh doanh và giá trị cốt lõi. |
+| **Market Research** |  Hoàn thành | Đã nghiên cứu 5 ứng dụng tương tự và xác định khoảng trống thị trường. |
+| **MVP Features** |  Đang triển khai | Dự kiến hoàn thiện trong giai đoạn tiếp theo. |
 
 ---
 
-> 📝 *Project Plan này được cập nhật định kỳ theo tiến độ thực tế trên GitHub Project Board của nhóm BHAK.*
+>  *Project Plan này được cập nhật định kỳ theo tiến độ thực tế trên GitHub Project Board của nhóm BHAK.*
