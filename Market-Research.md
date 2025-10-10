@@ -47,7 +47,7 @@ Nhóm đã trực tiếp **trải nghiệm và phân tích một số nền tả
 
 ---
 
-## 🔍 Kết luận
+## Kết luận
 
 Qua quá trình nghiên cứu và trải nghiệm thực tế, nhóm nhận thấy rằng **các nền tảng hiện có vẫn chưa thực sự đáp ứng đầy đủ nhu cầu của người dùng Việt Nam** trong việc mua bán và trao đổi đồ cũ.  
 Một số hạn chế nổi bật có thể kể đến như:
