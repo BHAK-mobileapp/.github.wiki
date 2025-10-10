@@ -26,7 +26,7 @@ Nhóm chia kế hoạch thành **3 giai đoạn chính**, tương ứng với ti
 
 | Milestone | Mục tiêu | Thời gian dự kiến |
 |------------|-----------|------------------|
-| **Sprint 1 – BTL1: Ideation & Research** | Hoàn thiện khảo sát, nghiên cứu thị trường, Business Canvas và thiết lập GitHub. | 09/2025 |
+| **Sprint 1 – Ideation & Research** | Hoàn thiện khảo sát, nghiên cứu thị trường, Business Canvas và thiết lập GitHub. | 09/2025 |
 | **Sprint 2 – MVP Development** | Phát triển các tính năng cốt lõi (đăng bài, chat, tìm kiếm, đánh dấu “đã trao”). | 10–11/2025 |
 | **Sprint 3 – Testing & Final Presentation** | Hoàn thiện UI, sửa lỗi và chuẩn bị báo cáo trình bày cuối kỳ. | 12/2025 |
 
