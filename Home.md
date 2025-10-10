@@ -1,33 +1,33 @@
-# 📱 EcoTrade – Dự án Ứng dụng Mua Bán & Trao Đổi Đồ Cũ
+# EcoTrade – Dự án Ứng dụng Mua Bán & Trao Đổi Đồ Cũ
 
 > *“Give old things a new life — Trao đồ cũ, nhận niềm vui mới!”*
 
 ---
 
-## 🧩 Giới thiệu chung
+## 1. Giới thiệu chung
 **EcoTrade** là dự án phát triển ứng dụng di động nhằm **kết nối người có đồ dùng dư thừa với người đang cần**, tạo nên một **cộng đồng trao đổi đồ cũ an toàn, minh bạch và thân thiện với môi trường**.  
 Ứng dụng hướng đến việc thúc đẩy **lối sống xanh**, giảm lãng phí và lan tỏa tinh thần **“cho đi là còn mãi”** 🌱  
 
 ---
 
-## 👥 Nhóm phát triển
+## 2. Nhóm phát triển
 - **Tên nhóm:** BHAK  
 - **Thành viên:**
-  - 🧑‍💻 Mai Quốc Bình  
-  - 👨‍💻 Trần Ngọc Khánh Huy  
-  - 👩‍💻 Ngô Quang Anh  
-  - 👨‍💻 Huỳnh Nguyễn Phúc Khang  
+  -  Mai Quốc Bình  
+  -  Trần Ngọc Khánh Huy  
+  -  Ngô Quang Anh  
+  -  Huỳnh Nguyễn Phúc Khang  
 
 ---
 
-## 🧭 Mục tiêu của dự án
+## 3. Mục tiêu của dự án
 - Xây dựng ứng dụng di động **mua bán – tặng – trao đổi đồ cũ** dễ sử dụng, trực quan.  
 - Đảm bảo **an toàn giao dịch** và **xác thực người dùng** thông qua hệ thống đánh giá và kiểm duyệt.  
 - Góp phần **giảm rác thải**, **tiết kiệm chi phí**, và **thúc đẩy tiêu dùng bền vững** trong cộng đồng sinh viên và hộ gia đình trẻ.
 
 ---
 
-## 📚 Cấu trúc Wiki
+## 4. Cấu trúc Wiki
 Wiki này được chia thành các phần sau:
 
 | Mục | Nội dung |
